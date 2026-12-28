@@ -1,6 +1,6 @@
 const releases = [
   {
-    title: "Freceuncia",
+    title: "Frecuencia",
     type: "EP",
     year: "2022",
     cover: "/music/frecuencia.png",
