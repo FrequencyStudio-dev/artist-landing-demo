@@ -1,18 +1,18 @@
 const shows = [
   {
-    date: "12 OCT 2026",
+    date: "12 OCT 2027",
     venue: "Sala del Museo",
     city: "Montevideo",
     ticketsUrl: "#",
   },
   {
-    date: "28 OCT 2026",
+    date: "28 OCT 2027",
     venue: "La Trastienda",
     city: "Montevideo",
     ticketsUrl: "#",
   },
   {
-    date: "08 NOV 2026",
+    date: "08 NOV 2027",
     venue: "Niceto Club",
     city: "Buenos Aires, Argentina",
     ticketsUrl: "#",
